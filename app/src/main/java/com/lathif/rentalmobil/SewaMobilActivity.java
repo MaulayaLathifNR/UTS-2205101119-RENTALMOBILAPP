@@ -1,4 +1,4 @@
-package com.agus.rentalmobil;
+package com.lathif.rentalmobil;
 
 import androidx.appcompat.app.AppCompatActivity;
 
