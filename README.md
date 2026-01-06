@@ -17,5 +17,5 @@ Smartphone (Android)
 - GitHub
 
 ## Luaran
-- Screenshot aplikasi
+- Screenshot aplikasi link gdrive : https://drive.google.com/drive/u/0/folders/1rg-yEGs2njtzSeg2uBdJIsGQ7lmxU-ee
 - Source code (repository ini)
